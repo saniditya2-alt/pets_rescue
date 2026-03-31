@@ -1,0 +1,154 @@
+/* Google Font (optional but nice) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Page background */
+body {
+    background: linear-gradient(180deg, #fff8f0, #f2e6d8);
+    color: #3b2f2f;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)
+    ),
+    url("asests/dogs.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+.hero-btn {
+    padding: 40px 20px;
+    background: #ffb703;
+    color: #3b2f2f;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #ffd166;
+    transform: scale(1.05);
+}
+
+/* CARD STYLE (About & Contact) */
+.card {
+    background: #ffffff;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #6b4f4f;
+}
+
+/* GALLERY */
+.gallery {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.pet-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.pet-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 50px 20px rgba(0,0,0,0.1);
+    transition: 0.1s;
+}
+
+.pet-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.pet-card h3 {
+    padding: 15px;
+    background: #ffb703;
+    color: #3b2f2f;
+}
+
+.pet-card:hover {
+    transform: translateY(-100px);
+}
+
+/* CONTACT FORM */
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.contact button {
+    padding: 12px;
+    background: #6a994e;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background: #527a3b;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #6b4f4f;
+    color: #fff;
+}
